@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/7zip">
+        <file>7zip/7z.dll</file>
+        <file>7zip/7z.exe</file>
+        <file>7zip/7-zip.dll</file>
+        <file>7zip/7-zip32.dll</file>
+    </qresource>
+</RCC>

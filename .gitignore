@@ -47,3 +47,21 @@ compile_commands.json
 
 # QtCreator local machine specific files for imported projects
 *creator.user*
+
+# Qt Creator / build output
+build/
+.qtc_clangd/
+*.qm
+
+# macOS
+.DS_Store
+
+# Tool locali
+.serena/
+
+# Dati di riferimento (64 MB)
+impulsi_di_riferimento/
+
+# DLL necessarie alla build (eccezioni a *.dll)
+!7zip/*.dll
+!libfftw3.dll
